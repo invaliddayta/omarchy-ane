@@ -1,3 +1,0 @@
-#!/bin/sh
-# Preserve the contributor's configured identity. The pre-commit hook checks it.
-exit 0

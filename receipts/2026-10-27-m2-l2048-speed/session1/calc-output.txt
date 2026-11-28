@@ -1,8 +1,0 @@
-A1: per-prompt step_p50 [0.1879, 0.1861, 0.1862]  arm median 0.1862  GPU jobs start 0 end 0  rc 0 fault lines 0
-G1: per-prompt step_p50 [0.1691, 0.1673, 0.1677]  arm median 0.1677  GPU jobs start 0 end 0  rc 0 fault lines 0
-G2: per-prompt step_p50 [0.1703, 0.1676, 0.1679]  arm median 0.1679  GPU jobs start 0 end 0  rc 0 fault lines 0
-A2: per-prompt step_p50 [0.1889, 0.185, 0.1857]  arm median 0.1857  GPU jobs start 0 end 0  rc 0 fault lines 0
-mean A 0.18595  mean G 0.16780  G below A 9.76 percent
-A arms differ 0.27 percent, G arms differ 0.12 percent
-gates: >=10 percent NO; A within 1 percent yes; G within 1 percent yes; GPU quiet at every arm start and end yes; rc 0 and 0 fault lines yes
-SESSION VALID FOR A CLAIM: NO
